@@ -4,8 +4,12 @@ Short rule IDs for audits, critique rows and pre-delivery checks. Use the ID in 
 ("fails `focus-not-obscured`"). The detail lives in the reference named in brackets. Categories
 follow the priority order in SKILL.md: fix from the top down. Web-code specifics are in 18.
 
+Legacy IDs remain stable for existing audits. Quantities in craft and motion examples
+are diagnostic starting points. Cite an actual problem before raising a finding.
+Use the project’s own budgets and supported sizes.
+
 ## 1. Accessibility [08, 04, 18]
-- `contrast-text` text ≥ 4.5:1 (large ≥ 3:1), both themes, measured.
+- `contrast-text` text ≥ 4.5:1 (large ≥ 3:1), supported themes, measured.
 - `contrast-ui` icons that carry meaning, input borders, focus rings ≥ 3:1.
 - `focus-visible` focus ring always shown, 2–4 px, offset; `focus-not-obscured` not hidden by sticky
   bars, banners or overlays (WCAG 2.2).
@@ -66,18 +70,18 @@ follow the priority order in SKILL.md: fix from the top down. Web-code specifics
 
 ## 5. Fit to subject [14, 15, 13]
 - `direction-written` a direction plan exists and passed the genericity test.
-- `one-bold-move` one named memorable element; the rest is quiet.
-- `no-unjustified-tell` no tell from 15 without a one-line reason from the brief.
-- `human-touch` real content, optical alignment, one vernacular detail, an accessory removed.
+- `one-bold-move` intentional visual hierarchy, including quiet compositions.
+- `no-unjustified-tell` flag a repeated pattern only with evidence of harm or poor fit.
+- `human-touch` real content, optical alignment, details grounded in the product.
 - `no-emoji-icons` one consistent SVG icon set, one stroke width, one fill style per level.
-- `one-primary-action` a single primary CTA per screen.
+- `one-primary-action` clear next action for sequential tasks, visible peers for exploration.
 - `structure-is-information` numbering only for sequences; every border and label encodes something.
 - `platform-adaptive` iOS, Android, web and desktop idioms respected (17).
 - `elevation-consistent` one shadow and elevation scale; blur only to show something sits behind.
 
 ## 6. Layout and responsive [16, 06]
 - `breakpoints-checked` 375 / 768 / 1024 / 1440 and phone landscape.
-- `no-horizontal-scroll` at any width.
+- `no-horizontal-scroll` no unintended page overflow at supported widths.
 - `never-disable-zoom` no `maximum-scale=1` or `user-scalable=no`.
 - `readable-body-16` body text ≥ 16 px on mobile.
 - `measure-under-80` body lines 45–75 characters (35–60 on phones).
@@ -87,33 +91,33 @@ follow the priority order in SKILL.md: fix from the top down. Web-code specifics
 - `fixed-element-offset` fixed bars reserve space so content is not hidden behind them.
 - `dvh-not-vh` `min-height: 100dvh` rather than `100vh` on mobile.
 - `z-index-scale` a defined layer scale, no arbitrary 9999.
-- `container-width` one consistent max content width on desktop.
+- `container-width` container widths reflect reading, comparison or media needs.
 
 ## 7. Typography and colour [16, 04]
-- `scale-ratio` sizes come from one ratio; 6–8 roles.
-- `weights-2-3` two or three weights, each with one job.
+- `scale-ratio` roles are distinguishable at actual size.
+- `weights-2-3` weights have clear jobs and load correctly.
 - `line-height` body 1.5–1.7; complex scripts 1.6–1.7; display 1.05–1.3.
 - `tabular-numbers` tables, timers and prices use fixed-width digits.
 - `heading-balance` short headings use balanced wrapping; no forced non-breaking spaces in prose.
-- `one-meaning-per-colour` brand and status colours never share a hue.
+- `one-meaning-per-colour` brand and status remain distinguishable.
 - `dark-mode-tonal` dark mode uses tuned, lighter or desaturated tones, not inverted colours;
   contrast measured on its own.
 - `tokens-only` no raw colours, sizes, font values or durations.
 
 ## 8. Motion [10, 11]
-- `motion-has-job` every animation is feedback, orientation, state change, attention or continuity.
-- `one-orchestrated-moment` one page-load or reveal sequence per view, not effects on every section.
-- `motion-tokens` durations 100 / 120 / 200 / 300 ms, emphasis 400–600 ms, from tokens only.
-- `exit-faster-than-enter` exits at about 65% of the enter time.
+- `motion-has-job` movement serves interaction or expression.
+- `one-orchestrated-moment` coherent pacing without competing effects.
+- `motion-tokens` timings reflect project interactions.
+- `exit-faster-than-enter` dismissal feels responsive.
 - `easing-by-direction` ease-out to enter, ease-in to leave, linear only for progress.
 - `spring-for-gestures` user-moved elements release into a spring with the finger's velocity.
 - `from-the-source` overlays and details grow from their trigger; navigation direction is consistent.
-- `stagger-30-50ms` per item, for about 6 items at most.
+- `stagger-30-50ms` stagger supports reading order without delaying access.
 - `transform-opacity-only` animate transform and opacity, not layout properties; no `transition: all`.
 - `interruptible` a new user action cancels or reverses the running animation; input never blocked.
 - `final-state-explicit` rapid changes set the final state; nothing depends on animation-end events.
 - `no-lingering-fade` nothing rests below opacity 0.2.
-- `reduced-motion-fades` fades only under reduced motion; loops and parallax stop.
+- `reduced-motion-fades` instant updates or brief fades under reduced motion; loops and parallax stop.
 - `autoplay-controls` motion over 5 s next to content has pause, stop or hide.
 
 ## 9. Forms and feedback [06, 12]
@@ -135,7 +139,7 @@ follow the priority order in SKILL.md: fix from the top down. Web-code specifics
 
 ## 10. Navigation [06, 17]
 - `bottom-nav-max-5` at most 5 bottom tabs on mobile, each with icon and label.
-- `sidebar-at-1024` a sidebar from about 1024 px; a bottom bar or menu below.
+- `sidebar-at-1024` navigation adapts when content or labels run out of space.
 - `no-mixed-nav` one navigation pattern per level.
 - `back-predictable` back returns to the previous place with its scroll, filters and input.
 - `deep-link` every key screen and stateful view (tabs, filters, pages) is reachable by URL or deep link.

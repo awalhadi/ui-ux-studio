@@ -2,7 +2,7 @@
 /**
  * WCAG 2.x contrast checker for design tokens. No dependencies.
  *
- *   node contrast.mjs tokens.json                 check every declared pair, light and dark
+ *   node contrast.mjs tokens.json                 check every declared pair in supported themes
  *   node contrast.mjs --pair "#F59E0B" "#FFFFFF"  check one pair (prints ratio and verdicts)
  *
  * tokens.json shape (see assets/tokens.template.json):
@@ -13,6 +13,7 @@
  * Decorative pairs are listed but not enforced. Exits 1 on any failure.
  */
 import { readFileSync } from 'node:fs';
+import { pathToFileURL } from 'node:url';
 
 export const MIN = { text: 4.5, 'large-text': 3, ui: 3 };
 
@@ -26,7 +27,7 @@ function parseHex(hex) {
 }
 function channel(c) {
   const s = c / 255;
-  return s <= 0.03928 ? s / 12.92 : ((s + 0.055) / 1.055) ** 2.4;
+  return s <= 0.04045 ? s / 12.92 : ((s + 0.055) / 1.055) ** 2.4;
 }
 export function luminance(hex) {
   const [r, g, b] = parseHex(hex);
@@ -39,32 +40,63 @@ export function contrast(a, b) {
 
 function value(token, theme) {
   if (token == null) return undefined;
-  return typeof token === 'string' ? token : token[theme];
+  return typeof token === 'string' ? token : Object.hasOwn(token, theme) ? token[theme] : undefined;
 }
+
+const isRecord = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
+const isName = (v) => typeof v === 'string' && v.trim() !== '';
 
 export function checkTokens(tokens) {
   const rows = [];
   const failures = [];
-  if (!Array.isArray(tokens.pairs)) throw new Error('tokens file has no "pairs" array');
+  if (!Array.isArray(tokens?.pairs) || !tokens.pairs.length)
+    return { rows, failures: ['Expected a non-empty "pairs" array'] };
+  if (!isRecord(tokens.color) || !Object.keys(tokens.color).length)
+    return { rows, failures: ['Expected a non-empty "color" object'] };
   const themes = new Set();
-  for (const t of Object.values(tokens.color ?? {})) {
-    if (typeof t === 'string') themes.add('light');
-    else Object.keys(t).forEach((k) => themes.add(k));
+  for (const [name, token] of Object.entries(tokens.color)) {
+    if (typeof token === 'string') continue;
+    if (!isRecord(token) || !Object.keys(token).length || !Object.keys(token).every(isName)) {
+      failures.push(`Invalid theme map for ${name}`);
+      continue;
+    }
+    for (const theme of Object.keys(token)) themes.add(theme);
   }
-  for (const p of tokens.pairs) {
-    const kind = p.kind ?? 'text';
+  // Shared colours apply to all declared themes. Only a fully flat file implies light.
+  if (!themes.size) themes.add('light');
+  for (const [index, p] of tokens.pairs.entries()) {
+    if (!isRecord(p)) {
+      failures.push(`Invalid pair at index ${index}`);
+      continue;
+    }
+    const { kind = 'text' } = p;
+    if (!isName(kind) || (kind !== 'decorative' && !Object.hasOwn(MIN, kind))) {
+      failures.push(`Unknown kind at pairs[${index}]: ${JSON.stringify(kind)}`);
+      continue;
+    }
     const bgs = Array.isArray(p.bg) ? p.bg : [p.bg];
+    if (!isName(p.fg) || !bgs.length || !bgs.every(isName)) {
+      failures.push(`Expected foreground and background names at pairs[${index}]`);
+      continue;
+    }
     for (const theme of themes) {
       for (const bg of bgs) {
-        const fg = value(tokens.color[p.fg], theme);
-        const b = value(tokens.color[bg], theme);
+        const fg = Object.hasOwn(tokens.color, p.fg) && value(tokens.color[p.fg], theme);
+        const b = Object.hasOwn(tokens.color, bg) && value(tokens.color[bg], theme);
         if (!fg || !b) {
           failures.push(`${theme}: ${p.fg} on ${bg}: unknown token or missing ${theme} value`);
           continue;
         }
-        const ratio = contrast(fg, b);
+        let ratio;
+        try {
+          if (typeof fg !== 'string' || typeof b !== 'string') throw new Error('Expected hex strings');
+          ratio = contrast(fg, b);
+        } catch (error) {
+          failures.push(`${theme}: ${p.fg} on ${bg}: ${error.message}`);
+          continue;
+        }
         const min = MIN[kind];
-        const ok = min === undefined || ratio >= min;
+        const ok = kind === 'decorative' || ratio >= min;
         rows.push({ theme, fg: p.fg, bg, ratio, kind, ok });
         if (!ok) failures.push(`${theme}: ${p.fg} (${fg}) on ${bg} (${b}) is ${ratio.toFixed(2)}:1, needs ${min}:1 for ${kind}`);
       }
@@ -94,8 +126,16 @@ function main(argv) {
     console.error(`\n${failures.length} failing pair(s):\n` + failures.map((f) => '  ' + f).join('\n'));
     return 1;
   }
-  console.log(`\nAll ${rows.filter((r) => r.kind !== 'decorative').length} enforced pairs pass.`);
+  const count = rows.filter((r) => r.kind !== 'decorative').length;
+  console.log(count ? `\nAll ${count} enforced pairs pass.` : '\nDecorative pairs only. No contrast thresholds tested.');
   return 0;
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) process.exit(main(process.argv.slice(2)));
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  try {
+    process.exitCode = main(process.argv.slice(2));
+  } catch (error) {
+    console.error(error.message);
+    process.exitCode = 1;
+  }
+}

@@ -3,10 +3,10 @@
 Most bad UI is designed for the designer's own conditions: a new laptop, fast Wi-Fi, a calm
 afternoon, perfect eyesight. Discovery replaces those assumptions with the user's.
 
-## The design brief (fill this in before drawing)
+## Select relevant questions from the brief
 
-If you cannot ask the user now, fill it in with stated assumptions, propose a concrete subject,
-audience and primary job (see 14), and list the assumptions to confirm in your answer.
+Inspect the project before asking. Use available evidence, flag important unknowns
+and state only assumptions that affect the outcome. Skip irrelevant fields.
 
 ```
 Product / feature:
@@ -17,12 +17,12 @@ Network (always on, patchy, metered, offline for hours):
 Physical context (one hand on a bus, desk, dark room at 1 a.m., outdoors in sunlight):
 Languages and scripts; numerals; reading direction:
 Accessibility needs known in this audience (low vision, older users, colour blindness):
-The 3 jobs users hire this screen/product for:
+Tasks people need to complete:
 What failure costs the user (lost money, lost exam, embarrassment, lost time):
 Hard constraints (app size, page weight budget, legal rules, platform policies):
 What success looks like, measurably (task success, time, first-click accuracy, retention):
 Subject's materials, artefacts and vernacular (objects, places, words, symbols the audience knows):
-What competitors look like (so the design does not repeat them):
+Known conventions and competitor patterns worth keeping or questioning:
 Stack and platform (detected from the repo, never assumed):
 ```
 
@@ -48,10 +48,7 @@ months before an exam and suspicious of apps that promise guaranteed success."
 
 ## Outputs of discovery
 
-1. The filled brief.
-2. Two or three personas.
-3. Three to five core journeys written as one line each, for example
-   `Target → 5-question check (no login) → first explanation → save progress (OTP) → offer with a visible free option`.
-4. A list of hard budgets: page weight, app size, frame rate, the minimum font size.
-5. For anything that sets a look: the subject notes that feed the direction plan
-   (`14-visual-direction.md`).
+Keep only facts and unknowns that affect the assignment. For new identities capture
+the current and desired emotional state, positioning, cultural context, available
+media and observable success signals. Distinguish research from assumptions.
+Include personas or journey maps when supported by evidence and useful for the task.

@@ -2,11 +2,10 @@
 
 ## Designing a screen
 
-1. **Name its job** in one sentence. If it needs two sentences, it may be two screens.
-2. **Answer the 3 questions** (where do I stand, what now, what do I get) and place the answers
-   top to bottom, in that order.
-3. **Choose the one primary action.** Write its label as a verb plus the payoff.
-4. **Lay out zones** from top to bottom. On mobile, the primary action sits in thumb reach.
+1. Identify the task and the information people need to do it.
+2. Group related decisions and identify what must remain comparable.
+3. Name actions by their outcomes. Emphasise a next step only where one exists.
+4. Arrange zones for the intended reading and focus order at each size (16).
 5. **Bind every number to data.** For each number, name its source and the rule for when it is
    hidden (too little data, a cohort that is too small, not yet validated).
 6. **Design every state:** first-time user with no data, loading, empty, error, offline, a
@@ -40,20 +39,14 @@ than a fake zero.
 
 ## Navigation patterns
 
-**Mobile**
-- Bottom tab bar with 3 to 5 tabs, each a noun with an icon and a label. No hamburger menu for
-  main areas, because hidden navigation is navigation nobody uses.
-- Profile, settings and less frequent tools open from the header avatar or home cards.
-- The back gesture always works and never loses input without a warning.
-- At most 5 bottom tabs. One navigation pattern per level: do not mix tabs, a drawer and a
-  segmented control for the same set of places.
-- The current place is marked by more than colour (weight, an indicator bar, a filled icon).
+Start with the project's navigation model. Consider how often users switch areas,
+the number and length of labels, available space and platform conventions. Keep
+frequent destinations discoverable, the current location clear without colour and
+back navigation safe for drafts. Avoid duplicate controls for the same hierarchy.
 
-**Web**
-- A left sidebar (about 240 px, collapsible to 64) for apps; top navigation for content sites.
-- `Ctrl`/`Cmd`+`K` global search for products with many objects.
-- Breakpoints: under 600 px mobile layout, 600–1024 tablet, over 1024 desktop.
-- Data-heavy views (treemaps, charts) always have a table alternative.
+Test whether navigation crowds out the content with long translations or zoom.
+Switch patterns where space runs out, preserving focus, selection and scroll context.
+Provide keyboard access to search and a table alternative for charts.
 
 ## Flow design
 
@@ -80,5 +73,6 @@ Rules:
 - Form validation: on blur, not on each keystroke; once an error shows, re-check as the user types
   so it clears promptly. After a failed submit with several errors, move focus to a summary that
   links to each field. Never clear what the user typed.
-- Dashboards: a bento grid of `StatTile`s, each with one number and one meaning; at most one
-  hero tile.
+- Dashboards: identify the decisions being made. Align comparable values, keep units
+  and active filters visible, and distinguish exceptions from routine status. Choose a
+  table, timeline, chart or summary by what the user needs to compare.

@@ -1,11 +1,11 @@
 # Motion: <name of the animation or interaction>
 
 **Where:** <screen / component>   **Trigger:** <tap, hover, route change, data arrives, scroll position, none (load)>
-**Job (one of):** feedback / orientation / state change / attention / continuity
+**Purpose:** feedback / orientation / state change / attention / continuity / expression / other
 **Why it is needed:** <one sentence; if you cannot write it, cut the animation>
 
 ## What moves
-| Element | Property (transform / opacity only) | From | To | Token (duration, easing or spring) |
+| Element | Property | From | To | Token (duration, easing or spring) |
 |---|---|---|---|---|
 | | | | | |
 
@@ -13,14 +13,7 @@ Origin: <transform-origin, the trigger it grows from>
 Direction: <forward / back; mirrored in RTL?>
 
 ## Choreography
-```
-0 ms     container fades and rises 14 px   (duration.base, ease.out)
-+40 ms   item 1                            (stagger 40 ms, max 6 items)
-+80 ms   item 2
-…        rest arrive together
-exit     all at once, duration.base exit (130 ms), ease.in
-```
-Total length: ___ ms (≤ 600 ms, or ≤ duration.slow for navigation)
+<sequence, overlap, total duration and rationale from distance, mass and frequency>
 
 ## Interruption and repeats
 - A new action mid-animation: <reverses from the current value / jumps to the final state>
@@ -39,7 +32,8 @@ Total length: ___ ms (≤ 600 ms, or ≤ duration.slow for navigation)
 <web: CSS / View Transitions / library · iOS · Android · desktop; haptics, if any, and the system setting they follow>
 
 ## Performance
-- Target: 60 fps on <low-end device>
+- Target: <frame budget and observed pacing on target device>
+- Playback: <normal, slowed, rapid reversal, reduced motion and any unchecked paths>
 - `will-change` only during the animation; paused when off screen; cleaned up on unmount
 - Asset budget (Lottie or Rive): ___ KB
 

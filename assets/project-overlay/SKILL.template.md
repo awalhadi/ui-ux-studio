@@ -5,7 +5,7 @@ description: <Product>'s design rules for any UI work in this repo, in <app fold
 
 # <Product> design
 
-First load the general method: the `ui-ux-studio` skill. Use its workflow, non-negotiables and review
+First load the general method: the `ui-ux-studio` skill. Use its workflow, essential constraints and review
 gate. This file adds what is specific to <Product>, and where the two differ, **<Product>'s own
 sources win**.
 
@@ -30,14 +30,13 @@ sources win**.
 
 - The direction record is `direction-log.md` next to this file: the Master plus page overrides.
   Read it before any work that changes a look. Extend that direction; do not start a new one unless
-  the owner asks. Add every attempt, including plan-only ones, to its *Directions tried* log.
-- Run ui-ux-studio's Pass 1 (direction plan and genericity test) for: <which pages or screens>.
-  <Area> screens keep their override (<dials>) and get the genericity test only.
+  the owner asks. Record authorised changes in *Directions tried*.
+- Explore alternatives for <areas open to redesign>. Preserve <pinned decisions>.
 - Generic tells used on purpose today (owner accepted): <list>. Do not spread them to new places.
 
 ## Motion
 
-- Motion signature: <character, curves, the one moment>.
+- Motion signature: <interaction behaviour and timing where applicable>.
 - Library: <CSS only / Motion / GSAP / platform APIs>; <budget rule>.
 - No motion in: <high-stakes areas>.
 
@@ -51,5 +50,5 @@ sources win**.
 
 ## Before reporting a screen
 
-Fill in ui-ux-studio's pre-delivery gate (`references/19-review-gate.md`) and include it in the report
-or PR, stating what was measured and what was not checked. Also run: `<project commands>`.
+Run `<project commands>` and report relevant results and unchecked items from
+`references/19-review-gate.md`.

@@ -8,22 +8,11 @@
 | Question | Answer on this screen | Element |
 |---|---|---|
 | Where do I stand? | | |
-| What should I do now? | | the primary button: "<verb + payoff>" |
+| What should I do now? | | action or exploration path |
 | What do I get? | | |
 
-## Layout (top to bottom)
-```
-┌──────────────────────────────┐
-│ header                        │
-├──────────────────────────────┤
-│ zone 1                        │
-├──────────────────────────────┤
-│ zone 2   [ Primary action ] │
-├──────────────────────────────┤
-│ zone 3                        │
-└──────────────────────────────┘
-```
-Web / tablet differences:
+## Layout and reflow
+<content relationships, order, narrow and wide composition, media fallback>
 
 ## Components used
 <list from the component library; any new one needs a design-system change first>
@@ -34,10 +23,10 @@ Web / tablet differences:
 | | | |
 
 ## States
-| State | What the user sees | Primary action |
+| State | What the user sees | Available actions |
 |---|---|---|
 | First use (no data) | | |
-| Loading | skeleton matching layout | |
+| Loading | stable layout and waiting feedback | |
 | Normal | | |
 | Empty | | |
 | Error | cause + what is safe + retry | |
@@ -58,4 +47,4 @@ Font scale 200% behaviour:
 - **AC:** Given <edge case>, then <result>.
 
 ## Review gate
-<paste the checklist from references/19-review-gate.md>
+<report relevant checks from references/19-review-gate.md>

@@ -4,19 +4,19 @@
     {
       "id": 1,
       "prompt": "We're building a personal budgeting app in React Native (Expo). Design the onboarding: 3 screens max, it should feel calm and trustworthy, and I want nice animations between steps.",
-      "expected_output": "Discovery assumptions, a direction plan with named colours, type, dials and a motion signature, genericity test result, screen specs with one primary action and all states, a motion spec using the motion tokens with Reanimated code and a reduced-motion branch, and the review gate with not-checked lines marked.",
+      "expected_output": "At most three screens. Explain the trust tradeoff and the chosen hierarchy. Show interruption-safe Expo transitions and a reduced-motion path. Identify what requires device checks.",
       "files": []
     },
     {
       "id": 2,
       "prompt": "Our SaaS landing page has a gradient hero, a big '10x faster' stat, three rounded feature cards with icons, and fade-up on every section. My boss says it looks AI-generated. Critique it and propose something better. We sell scheduling software for veterinary clinics.",
-      "expected_output": "Proposal-Problem-Change critique naming specific tells (SaaS card kit, big-number hero, fade-up everywhere, unsourced claim), a new direction grounded in veterinary clinic vernacular, one bold move, one orchestrated motion moment, copy rewritten without hype, short-form gate.",
+      "expected_output": "Explain the actual impact of the current hierarchy and unsupported claims. Compare distinct content arrangements for veterinary scheduling and select one with concrete copy. Respect justified conventions and avoid compulsory effects.",
       "files": []
     },
     {
       "id": 3,
       "prompt": "Set up design tokens for a Flutter fitness app with light and dark mode. Brand colour is #22C55E. Check contrast.",
-      "expected_output": "tokens.json in the template shape with semantic names, light and dark values, pairs and a motion block; contrast.mjs run with ratios reported; the vivid green kept for fills with a darker text shade; Flutter ThemeExtension guidance from 17.",
+      "expected_output": "Preserve the pinned green in a suitable role. Check actual text and UI pairs in both themes, including on-brand text. Report measurements and map tokens to Flutter.",
       "files": []
     },
     {
@@ -28,7 +28,7 @@
     {
       "id": 5,
       "prompt": "Add page transitions and micro-interactions to our Next.js app router site. Keep it tasteful.",
-      "expected_output": "Motion plan with jobs per animation, View Transitions with fallback or Motion layout animations, press feedback, tokens as CSS variables, reduced motion handled globally, performance notes, motion section of the gate.",
+      "expected_output": "Make transitions fit the navigation and repetition. Cover rapid reversal, focus, reduced motion, content availability and performance. State which behaviours were verified.",
       "files": []
     },
     {
@@ -46,7 +46,7 @@
     {
       "id": 8,
       "prompt": "Make a design skill for this repository so every agent follows our design system.",
-      "expected_output": "A project overlay created from the template at .claude/skills/<product>-design/SKILL.md with sources of truth, enforced rules, motion signature, traps and open questions, plus a direction record started from the template.",
+      "expected_output": "An overlay and direction record using the host project conventions, existing token and component sources, pinned constraints and open choices. No competing system or invented brand rules.",
       "files": []
     },
     {

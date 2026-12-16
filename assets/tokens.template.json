@@ -1,5 +1,5 @@
 {
-  "$comment": "Starter tokens. Semantic names only. Every foreground/background combination used in the UI is declared in `pairs` and checked by scripts/contrast.mjs. Replace the brand values, keep the structure, re-run the check. Motion values follow references/10-motion-system.md.",
+  "$comment": "Runnable example only. Derive every visual value from the project. Semantic names only. Every foreground/background combination used in the UI is declared in `pairs` and checked by scripts/contrast.mjs. Reuse the structure and re-run the check.",
   "color": {
     "bg":              { "light": "#F7F6F2", "dark": "#0B0F19" },
     "surface":         { "light": "#FFFFFF", "dark": "#111827" },
@@ -44,7 +44,7 @@
     "caption": { "mobile": 13, "web": 13, "weight": 400, "lineHeight": 1.5 }
   },
   "font": {
-    "sans": "'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
+    "sans": "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
     "mono": "ui-monospace, 'SF Mono', Menlo, monospace"
   },
   "space":  { "1": 4, "2": 8, "3": 12, "4": 16, "5": 24, "6": 32, "7": 48 },

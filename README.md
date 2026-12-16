@@ -17,10 +17,10 @@ and JavaFX. MIT licensed, no dependencies to read, and two small Node scripts to
 
 | Area | What the agent gets |
 |---|---|
-| **Visual direction** | A design plan made for your product's subject, plus a genericity test against the looks that read as templated or AI-made (cream + serif, SaaS card kits, gradient heroes, fade-up on every section) |
+| **Visual direction** | Compare different compositions using real content, then choose by audience needs, identity and constraints. Inspect the rendered result and retest changes. |
 | **Design system** | Semantic design tokens for colour, typography, spacing, radius, elevation and motion, light and dark mode, with every text and background pair contrast-checked |
 | **Animation and motion design** | Motion tokens, choreography, gestures, springs, page and shared-element transitions, micro-interactions, and reduced-motion fallbacks, with copy-paste code for CSS, View Transitions, Motion (Framer Motion), GSAP, Tailwind, Vue, Svelte, Reanimated, Flutter, SwiftUI, Compose and XAML |
-| **Screens and flows** | Screen specs with one primary action, all states (loading, empty, error, offline), and "Given … then …" acceptance criteria; checkout, paywall, onboarding and exam flows |
+| **Screens and flows** | Screen specs with task-specific action hierarchy, applicable states (loading, empty, error, offline), and "Given … then …" acceptance criteria; checkout, paywall, onboarding and exam flows |
 | **Components** | Component specs with anatomy, every state, sizes, motion and accessibility |
 | **Accessibility** | WCAG 2.2 AA checklist, focus, screen readers, touch targets, text scaling, contrast measurement |
 | **UI code audit** | Web interface rules with terse `file:line` findings, plus an automated anti-pattern scanner |
@@ -45,10 +45,13 @@ UI/UX Studio builds on all three; see [NOTICE](NOTICE) for credits.
 
 ## Benchmark
 
-In a trigger test with Claude Code (20 realistic prompts, half of them near misses), the agent
+In a historical v1 trigger test with Claude Code (20 realistic prompts, half of them near misses), the agent
 loaded UI/UX Studio for **8 of 10** design, motion, token, accessibility and RTL tasks, and for
 **0 of 10** unrelated tasks. Method, data and a runner you can re-use are in
 [docs/benchmark.md](docs/benchmark.md) and `evals/trigger/`.
+
+The [visual benchmark](docs/benchmark.md#visual-quality) compares rendered outputs
+on eight briefs. The trigger scores above measure activation only.
 
 ## Install
 
@@ -93,7 +96,9 @@ node ui-ux-studio/scripts/contrast.mjs --pair "#4F46E5" "#FFFFFF"
 node ui-ux-studio/scripts/ui-lint.mjs src/                       # web UI anti-patterns, file:line
 ```
 
-Both exit 1 on failure, so they can run in CI.
+Both exit 1 on failure. Run `node evals/contrast.test.mjs` from the skill root for regression tests.
+The contrast checker validates declared opaque hex pairs. Empty checks, unknown kinds and
+missing values fail. Layered backgrounds require rendered inspection (reference 22).
 
 ## FAQ
 
@@ -115,8 +120,9 @@ Yes. It has a full motion system (durations, easing, springs, choreography, redu
 16 ready recipes with code for web, React Native, Flutter, SwiftUI, Compose and desktop.
 
 **How does it stop UI looking AI-generated?**
-Every new look goes through a direction plan and a genericity test that names the common AI
-defaults, then a human-touch pass for craft details and copy.
+Open briefs get competing concepts and a choice grounded in the actual task. The review
+checks typography, hierarchy, imagery, motion and brand fit on the rendered result.
+Existing project decisions remain in force, including legacy direction records.
 
 **Is it heavy on context?**
 No. `SKILL.md` is a short router; each task reads only the few reference files it needs.
@@ -124,8 +130,8 @@ No. `SKILL.md` is a short router; each task reads only the few reference files i
 ## Layout
 
 ```
-SKILL.md                 router: scope, project source first, modes, two passes, outputs, gate
-references/01–21         one topic per file (the mode table in SKILL.md says which to read)
+SKILL.md                 task routing, project context, creative choices and verification
+references/01–22         one topic per file (the mode table in SKILL.md says which to read)
 references/examples/     a worked example (a Bangla exam-prep app)
 assets/                  templates: direction, tokens, screen, component, motion, project overlay
 scripts/                 contrast.mjs, ui-lint.mjs
@@ -134,9 +140,9 @@ evals/evals.json         test prompts for skill evaluation
 
 ## Contributing
 
-Edit the reference that owns a topic. Keep motion values identical across `04-tokens.md`,
-`10-motion-system.md`, `11-motion-recipes.md` and `assets/tokens.template.json`, and run the prompts in
-`evals/evals.json` after changing the description or the mode table.
+Edit the reference that owns a topic. Keep examples consistent with the token format.
+Run the regression tests and prompts in `evals/evals.json` after workflow changes.
+Use `evals/visual.json` to compare design outcomes.
 
 ## License
 

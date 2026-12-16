@@ -8,11 +8,17 @@ Master for that page only. Do not overwrite this file without the owner's agreem
 
 **Subject / audience / primary job:**
 
-**Vernacular we borrow from:**
+**Project evidence, fixed choices and assumptions:**
+
+**Audience need, desired feeling and observable test:**
+
+**Concepts considered, decision and tradeoff (when open):**
+
+**Background, media, crop and fallback:**
 
 **Colour** (names map to tokens in `<tokens file>`):
 
-| Name | Hex (light / dark) | Token | Role |
+| Name | Value per supported theme | Token | Role |
 |---|---|---|---|
 | | | | |
 
@@ -22,30 +28,19 @@ Master for that page only. Do not overwrite this file without the owner's agreem
 |---|---|---|---|
 | | | | |
 
-Scale ratio: ___  Body measure: ___ characters  Body line height: ___
+**Type checks:** <real copy, fallback, scaling, script and numeral coverage>
 
-**Layout:** <one sentence>; alignment: <left / centre / justified, and why>
+**Layout:** <reading order, grouping, density and responsive changes>
 
-**Dials:** variance _ / motion _ / density _
+**Motion:** <purpose, timing, interruption and reduced alternative, or stillness>
 
-**Motion signature:** <character; curves and springs; the one orchestrated moment>
-
-**Principles:**
-1.
-2.
-3.
-
-**The one bold move:**
-
-**Tells we use on purpose** (from 15, with the reason):
-
-**Never:**
+**Verification:** <measured results, observations, feedback and open risks>
 
 ## Page overrides
 
 ### <page or area>
 - What differs from the Master, and why:
-- Dials for this page:
+- Evidence for this override:
 
 ## Directions tried
 

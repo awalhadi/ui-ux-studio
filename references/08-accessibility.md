@@ -5,7 +5,7 @@ Accessibility is not a final pass; it is cheaper in the tokens and components th
 ## Checklist
 
 **Perceivable**
-- [ ] Text contrast at least 4.5:1 (large text, 24 px or 18.66 px bold, at least 3:1), in both themes.
+- [ ] Text contrast at least 4.5:1 (large text, 24 px or 18.66 px bold, at least 3:1), in supported themes.
 - [ ] Icons, focus rings, input borders and essential UI edges at least 3:1.
 - [ ] Never colour alone: every status has an icon or shape and a word.
 - [ ] Text scales to 200% without clipping, overlap or horizontal scrolling on main screens.

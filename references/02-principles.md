@@ -4,19 +4,11 @@ Five principles. When a design decision is unclear, one of these usually settles
 
 ## 1. The 3-Second Rule
 
-Within about 3 seconds on any main screen, a user can answer, without thinking:
-
-1. **Where do I stand?** Status, progress or readiness.
-2. **What should I do now?** One primary action.
-3. **What do I get?** The payoff of that action.
-
-Consequences:
-- Exactly **one primary button** per screen. Everything else is secondary, tertiary or a link.
-- The primary label is a verb plus the payoff: "Start revision (25 min)", not "OK" or "Continue".
-- When the main task is done, the primary action moves to the best next useful thing, **never to
-  an upsell**. Selling at the moment of success feels like a trap.
-- Test it: a first-click test with at least 8 target users, where at least 80% tap the intended
-  action within 3 seconds.
+Use a brief glance to check orientation. Can someone tell where they are, what
+matters and what they can do? For a sequential task, emphasise the next decision
+and its consequence. For browsing, reading, monitoring or parallel work, give
+comparable options equal footing and highlight genuine exceptions. Test with a
+representative task. A designer’s impression is separate from first-click evidence.
 
 ## 2. Trust over hype
 
@@ -61,8 +53,8 @@ message says the plain cause, what is safe, and how to retry.
   make no health claims ("dark mode reduces eye strain" is not proven).
 - **Progressive disclosure.** The always-visible part answers the main question. Detail lives
   behind clear pills or sheets ("Why are the other 3 options wrong?").
-- **One meaning per colour.** If green means "correct" or "mastered", the brand colour must not be
-  green. Brand and status colours must never compete.
+- **Distinguish brand and status.** Where colours overlap, use clear context, words
+  and shape to preserve meaning (22).
 - **Consistency beats cleverness.** The same thing looks and behaves the same everywhere.
 - **Fewer fonts.** Each font family costs download size and visual noise. One well-chosen family
   per script is usually enough.

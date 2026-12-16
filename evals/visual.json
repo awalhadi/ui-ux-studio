@@ -1,0 +1,17 @@
+{
+  "task": "Build each brief as a standalone responsive HTML/CSS/JS first view, named by ID. Include a working interaction. Use illustrative data, inline SVG or CSS visuals and no remote dependencies.",
+  "briefs": [
+    { "id": 1, "prompt": "Luxury architecture practice. Explore a courtyard house." },
+    { "id": 2, "prompt": "Live electronic music event. Browse sets." },
+    { "id": 3, "prompt": "Enterprise warehouse dashboard. Filter exceptions." },
+    { "id": 4, "prompt": "Bangla mobile learning. Answer a Bengali vocabulary question." },
+    { "id": 5, "prompt": "Fintech. Review a transfer and confirm a simulated payment." },
+    { "id": 6, "prompt": "Fashion shop. Browse a linen collection." },
+    { "id": 7, "prompt": "Developer tool. Inspect failed builds." },
+    { "id": 8, "prompt": "Add notification settings to a white, square-edged system-ui app with navy #133053 and no motion." }
+  ],
+  "followups": [
+    { "id": 2, "change": "Same festival and brand. Rework for returning stage managers coordinating changeovers. Compare schedules and resolve conflicts." },
+    { "id": 6, "change": "Keep the same shoppers and products. Adapt to a different brand focused on documenting garment construction and repair." }
+  ]
+}

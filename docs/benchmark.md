@@ -63,3 +63,58 @@ for 14 queries an agent would form for this skill's use cases. Top result shown.
 - The `find-skills` skill tells agents to prefer skills with **1K+ installs**, to be cautious under
   **100**, and to check that the source repo has **100+ stars**. A new skill will not be
   recommended automatically until it crosses those thresholds.
+
+## Visual quality
+
+Run the eight briefs in `evals/visual.json` against the original and revised skills in
+separate clean sessions. Keep the model, prompts, asset constraints, tool access, time
+budget and viewport conditions comparable. Record revisions and any differences.
+Give each builder the task and briefs only. Use the followups separately to check how
+one change in audience or positioning affects composition while preserving pinned choices.
+
+1. Exercise the interaction, keyboard focus, rapid input and reduced motion. Check
+   375, 768, 1024 and 1440 CSS pixels, text scaling, font shaping and contrast. Log
+   failures separately. Save settled PNGs at 375×850 and 1440×850 as
+   `<id>-<width>.png` in each version's directory.
+2. Run `node evals/blind.mjs baseline-dir candidate-dir fresh-output-dir` from the
+   skill root. Keep the key private. Give a reviewer only the briefs and the
+   `review/` copies. A/B order is random per brief and stable across widths.
+3. Record A, B or tie and concrete evidence for each pair before opening
+   `candidate.json`. Judge task clarity, identity, legibility, composition, media
+   and responsive hierarchy. Inspect the set for repeated patterns without a
+   task-based reason. Evaluate pacing and interruption in playback separately.
+4. Target at least six candidate wins out of eight, counting ties as no win.
+   Any critical regression in access or task completion blocks acceptance. Record
+   untested risks and resolve observed failures before a fresh run. Keep all runs
+   and distinguish model judgement from human feedback and actual usage.
+
+The nine prompts in `evals/evals.json` cover functional behaviour. Evaluate against
+the expected outcomes with compatible project fixtures. Record partial checks when
+native tooling or a real project is missing. Neither suite measures trigger recall.
+
+### Development runs for 2.0
+
+The baseline used revision `988ddfd`. Separate agents built eight offline HTML
+prototypes per version with CSS or SVG assets and illustrative content. A model
+reviewed anonymised pairs at 375 and 1440 px. This is a small design exercise.
+Different content and implementation choices can affect the result. There was
+no participant study, native-device performance measurement or production integration.
+
+- First comparison, four candidate wins (warehouse, transfer, linen, settings).
+  The other four exposed weak subject detail, lost schedule context and hidden
+  comparisons. We revised the creative and rendered review guidance.
+- Second comparison with a fresh builder and reviewer, four candidate wins (event,
+  warehouse, transfer, linen), one tie (Bangla learning) and three baseline wins
+  (architecture, builds, settings). The six-win target remains unmet. The reviewers
+  differed on settings, where the prototypes also offered different channel choices.
+  Future comparisons should supply the same records, artwork and feature inventory
+  to both builders. Final guidance on preserving comparisons and action visibility
+  was added after this run and has not been scored.
+- Followups on the first candidate kept event identity while switching to conflict
+  resolution for staff, and retained the products while changing the clothing brand
+  to focus on construction and repair. Both interactions worked at 320 and 1280 px.
+- The nine functional prompts were exercised with design responses and isolated
+  fixtures. Twelve Flutter colour pairs passed, Dart analysis passed, and the audit
+  found both seeded defects. The transition fixture was checked in Chromium with
+  normal and reduced motion. Native platforms, a live Next.js router and integration
+  with an existing product were outside this fixture run.

@@ -47,4 +47,4 @@ Reduced motion:
 - Do not:
 
 ## Gallery
-Every state above, in light and dark mode.
+Every applicable state in supported themes.

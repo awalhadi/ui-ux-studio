@@ -1,7 +1,6 @@
 # 05. Components
 
-Components are built once, with every state, then shown in a gallery in light and dark mode.
-Screens compose them and do not restyle them.
+Reuse the project library. Extend its variants when a recurring need emerges.
 
 ## The states matrix
 
@@ -14,18 +13,18 @@ Every interactive component designs each state that applies:
 | Focused | A 2 px focus ring at 3:1, offset from the edge; never removed |
 | Selected / On | Distinct by shape or icon as well as colour |
 | Disabled | Reduced emphasis, still readable; explain why nearby when it is not obvious |
-| Loading | Skeleton for content; inline spinner only inside a button, under about 1 s |
+| Loading | Stable layout, visible progress or clear waiting feedback |
 | Error | Inline, calm, plain cause plus how to fix; never a blocking modal for a recoverable error |
-| Empty | Illustration or icon, one line of reason, one action |
+| Empty | Explain the state and offer useful next steps if any |
 | Offline | What still works, what is safe, what waits |
 
-A component is not done until its gallery page shows every applicable state in both themes.
+Verify applicable states in supported themes, using the project gallery where available.
 
-## Core library (works for most products)
+## Optional patterns by use case
 
 | Component | Rules |
 |---|---|
-| `PrimaryButton` | One per screen; full width on mobile; min height 52 dp; verb plus payoff label |
+| `PrimaryButton` | Emphasise the next action in a focused task. Size for label, reach and context |
 | `SecondaryButton`, `GhostButton` | For other actions; never visually compete with the primary |
 | `ChoiceCard` (option) | Full-width touch card, min 56 dp, a fixed letter or radio marker. Feedback states (correct with a check icon, wrong with a cross icon) only where instant feedback fits; neutral or filled only in tests |
 | `Toggle` | Clear on and off states with a label that says what it does |
@@ -67,8 +66,8 @@ and "do not" examples.
 
 ## Motion in components
 
-Each component spec names its motion with tokens: press feedback (`duration.press`, scale 0.97),
-how it enters and leaves (from its trigger, exit faster), and what it does under reduced motion.
+Specify feedback, transition behaviour, interruption and the reduced-motion alternative
+where relevant. Use existing tokens for movement or update the state immediately.
 States change without moving surrounding layout. Patterns and code: `10-motion-system.md`,
 `11-motion-recipes.md`.
 

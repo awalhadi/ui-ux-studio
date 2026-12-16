@@ -5,10 +5,8 @@ Bangla is the worked case here; the same thinking applies to Devanagari, Tamil, 
 
 ## Fonts
 
-- One family per script, chosen for long reading (for Bangla: Noto Sans Bengali, variable). A
-  rounded display face is poor for long text. Add a second family only if both the size budget
-  and a usability test support it.
-- Pair a Latin family (for example Inter) for mixed text. Put the local script first in the stack.
+- Verify script coverage, shaping and reading comfort in the actual project fonts (16).
+- Match mixed scripts by perceived size and baseline. Inspect fallback per script.
 - Subset and ship only the weights in use. Each extra family costs app size and page weight.
 
 ## Rendering

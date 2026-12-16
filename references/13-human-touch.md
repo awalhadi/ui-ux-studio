@@ -8,6 +8,19 @@ what to do instead.
 
 ## Part A. Visual craft
 
+**Review the actual composition**
+- Trace a realistic task from the first frame through the changed state. For browsing,
+  see whether the user can narrow the field. For inspection, make the current selection
+  and the evidence it explains easy to see together. For learning, ask what clue an
+  illustration gives without giving away the answer. Use the task to pick the control.
+- Place the wide and narrow views side by side. Check what the first viewport spends
+  its space on. Look for stranded controls, half-visible rows that look complete,
+  large gaps that disconnect related facts and small text carrying the main idea.
+  Reallocate space when the important content suffers. Keep natural scrolling.
+- If several screens share a shell, hide the headings. Can the viewer distinguish
+  what each one is for by its content and controls? Keep useful consistency and
+  revisit components chosen purely because they were easy to implement.
+
 A human designer leaves evidence of decisions. Put that evidence in.
 
 **Content first, real content always.**
@@ -26,19 +39,10 @@ A human designer leaves evidence of decisions. Put that evidence in.
 - Spacing follows the scale, but related items sit visibly closer than unrelated ones (proximity is
   hierarchy).
 
-**Deliberate asymmetry, with a reason.**
-- A perfectly symmetric grid of identical cards is the default. Break the grid once, for the one
-  bold move: an oversized number that is the story, a cropped product image, a pulled quote in the
-  margin. Say why in the plan.
-- Vary rhythm between sections by their content, not by a template (a dense table, then a single
-  sentence with room around it).
-
-**Material from the subject's world.**
-- Borrow one detail from the vernacular (01, 14): the perforated edge of a ticket, the ruling of an
-  exam sheet, the stamp on a parcel, the grain of a seed packet. One detail, drawn well, carries more
-  identity than a gradient.
-- Illustrations and photos are specific to the product or absent. Stock people smiling at laptops
-  are worse than none.
+**Composition and material**
+- Choose regularity or asymmetry based on content relationships (16).
+- Let the product show through actual imagery, words or interaction (22). A physical
+  metaphor is optional. Check that any borrowed detail makes sense to the audience.
 
 **Details that show care.**
 - Typographic care: real quotes (“ ”), real ellipses (…), non-breaking spaces between a number and
@@ -50,9 +54,7 @@ A human designer leaves evidence of decisions. Put that evidence in.
 - Focus rings that were designed, not left at the browser default or removed.
 
 **Restraint.**
-- Remove one accessory before shipping: a second accent, a badge nobody needs, a divider that
-  separates nothing, a gradient, a label repeating its heading.
-- If an element would appear on any product in the category, ask what it does here.
+- Compare with and without a suspected distraction. Keep the stronger version.
 
 ## Part B. Copy: edit it until it sounds like a person
 
@@ -143,10 +145,10 @@ audience expects, and have a native speaker review the high-traffic strings.
 ## Part C. The human-touch check (add to the critique)
 
 - [ ] Real content, real lengths, real edge cases are in the design.
-- [ ] One detail from the subject's world is drawn well; nothing is decoration for its own sake.
+- [ ] The details fit the subject.
 - [ ] Optical alignment checked on icons, play buttons, large headlines and round shapes.
-- [ ] The grid breaks once, on purpose, for the bold move; the rest is calm.
-- [ ] Motion has one signature and a job for every animation.
+- [ ] The composition supports the intended reading order.
+- [ ] Motion supports the experience.
 - [ ] Copy passes Part B: no hype verbs, no invented specifics, actions keep one name, errors are
       plain.
-- [ ] One accessory removed.
+- [ ] Changes reviewed at actual size.

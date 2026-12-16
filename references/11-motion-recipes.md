@@ -1,8 +1,9 @@
 # 11. Motion recipes
 
-This file is code. The rules (when to animate, how much, what each duration means) live in `10-motion-system.md`; the token values come from `04-tokens.md`. Pick the recipe, pick your stack, keep the token names, and never ship a snippet without its reduced-motion branch.
+Choose the smallest useful recipe for the current stack. Adapt the example values
+to the project (10) and map them to its tokens (04). Keep reduced motion handling.
 
-**Contents.** Tokens in code · Reduced motion per stack · Recipes: 1 press and hover · 2 overlays (dialog, popover, menu, sheet) · 3 toast · 4 list insert, remove, reorder · 5 shared element and route transitions · 6 the one orchestrated page-load moment · 7 scroll-driven reveal and progress · 8 skeleton shimmer · 9 optimistic toggle · 10 number count-up · 11 expand and collapse · 12 drag-to-dismiss sheet · 13 form error feedback · 14 success and celebration · 15 magnetic cursor and tilt · 16 Lottie and Rive · Desktop XAML · Performance checklist · Anti-patterns. Read only the recipe you need.
+**Contents.** Tokens in code · Reduced motion per stack · Recipes: 1 press and hover · 2 overlays (dialog, popover, menu, sheet) · 3 toast · 4 list insert, remove, reorder · 5 shared element and route transitions · 6 optional page-load sequence · 7 scroll-driven reveal and progress · 8 skeleton shimmer · 9 optimistic toggle · 10 number count-up · 11 expand and collapse · 12 drag-to-dismiss sheet · 13 form error feedback · 14 success and celebration · 15 magnetic cursor and tilt · 16 Lottie and Rive · Desktop XAML · Performance checklist · Anti-patterns. Read only the recipe you need.
 
 ---
 
@@ -741,9 +742,9 @@ SharedTransitionLayout {
 
 ---
 
-### 6. The one orchestrated page-load moment
+### 6. Optional page-load sequence
 
-**When:** first paint of a hero or landing view, once per view, never on every route change. **Rule:** `duration.emphasis` total budget ≤ 600ms, stagger 30-50ms across at most 6 elements, everything else appears together. Content must be readable at frame zero if JS fails.
+**When:** the sequence establishes reading order without blocking an action. **Example budget:** `duration.emphasis` total budget ≤ 600ms, stagger 30-50ms across at most 6 elements, everything else appears together. Content must be readable at frame zero if JS fails.
 
 #### CSS only
 
@@ -1440,7 +1441,7 @@ In WinUI prefer built-in theme transitions (`EntranceThemeTransition`, `Repositi
 - [ ] `transform-origin` matches the physical source: menus at the trigger edge, progress bars at the start edge (flip it in RTL), scale-in from the centre only for centred dialogs.
 - [ ] SVG parts that rotate or scale use `transform-box: fill-box; transform-origin: center;`.
 - [ ] No layout reads (`getBoundingClientRect`, `offsetHeight`) inside animation loops; read once, then write. Batch reads before writes.
-- [ ] Hold 60 fps on a low-end Android phone with 4x CPU throttling in DevTools. If it drops, reduce the number of animated elements before tuning easing.
+- [ ] Profile frame pacing on target hardware. Label throttled simulations separately. If frames drop, reduce the number of animated elements before tuning easing.
 - [ ] Pause anything off-screen or in a background tab: `IntersectionObserver` for loops, Lottie, Rive, video; `document.visibilityState` for timers.
 - [ ] Clean up on unmount: `useGSAP` / `gsap.context().revert()` / `mm.revert()`, `removeEventListener` with the same named handler, `io.disconnect()`, `cancelAnimationFrame`, Flutter `controller.dispose()`, Lottie `destroy()`, Rive `cleanup()`.
 - [ ] Animations triggered by data (count-ups, list updates) are interruptible: a new value retargets from the current value instead of queuing.
@@ -1453,9 +1454,9 @@ In WinUI prefer built-in theme transitions (`EntranceThemeTransition`, `Repositi
 
 | Anti-pattern | Fix |
 |---|---|
-| Every section fades up on scroll | Reveal one or two sections that need it; the rest are simply there |
+| Every section fades up on scroll | Reveal only where the timing improves comprehension |
 | `transition: all 0.3s ease` | List properties and use tokens: `transform var(--motion-duration-fast) var(--motion-ease-out)` |
-| Exit as long as enter, or longer | Exit at ≈65% of enter with `ease.in` |
+| Dismissal feels sluggish | Try a shorter exit and measure when the next action becomes available |
 | Bouncy springs on forms, finance or exam screens | `spring.ui` (no overshoot); `spring.playful` only for playful brands in playful places |
 | Staggering 20 cards at 100ms each | 30-50ms across the first ~6, the rest appear with the last one; total ≤ 600ms |
 | Reduced motion handled by `animation: none` on everything, leaving content hidden at frame 0 | Start from the visible state; replace movement with a `duration.fast` fade |
