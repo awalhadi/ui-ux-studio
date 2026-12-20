@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 2,
+  "runId": "REPLACE_WITH_RUN_ID",
+  "reviewerType": "human",
+  "reviewerId": "REPLACE_WITH_ANONYMOUS_REVIEWER_ID",
+  "evidenceBundle": "REPLACE_WITH_REVIEW_SCREENSHOT_AND_INTERACTION_LOG_LOCATION",
+  "cases": {
+    "1": {
+      "firstLook": {
+        "prefer": "not_checked",
+        "lostIn": "not_checked",
+        "evidence": ""
+      },
+      "parity": {
+        "status": "not_checked",
+        "evidence": ""
+      },
+      "A": {
+        "scores": {
+          "taskHierarchy": null,
+          "composition": null,
+          "typographyLocalization": null,
+          "artDirectionIdentity": null,
+          "premiumCraft": null,
+          "responsiveContinuity": null
+        },
+        "evidence": {
+          "taskHierarchy": "",
+          "composition": "",
+          "typographyLocalization": "",
+          "artDirectionIdentity": "",
+          "premiumCraft": "",
+          "responsiveContinuity": ""
+        },
+        "gates": {
+          "task": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "access": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "truth": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "constraints": {
+            "status": "not_checked",
+            "evidence": ""
+          }
+        }
+      },
+      "B": {
+        "scores": {
+          "taskHierarchy": null,
+          "composition": null,
+          "typographyLocalization": null,
+          "artDirectionIdentity": null,
+          "premiumCraft": null,
+          "responsiveContinuity": null
+        },
+        "evidence": {
+          "taskHierarchy": "",
+          "composition": "",
+          "typographyLocalization": "",
+          "artDirectionIdentity": "",
+          "premiumCraft": "",
+          "responsiveContinuity": ""
+        },
+        "gates": {
+          "task": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "access": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "truth": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "constraints": {
+            "status": "not_checked",
+            "evidence": ""
+          }
+        }
+      }
+    },
+    "2": {
+      "firstLook": {
+        "prefer": "not_checked",
+        "lostIn": "not_checked",
+        "evidence": ""
+      },
+      "parity": {
+        "status": "not_checked",
+        "evidence": ""
+      },
+      "A": {
+        "scores": {
+          "taskHierarchy": null,
+          "composition": null,
+          "typographyLocalization": null,
+          "artDirectionIdentity": null,
+          "premiumCraft": null,
+          "responsiveContinuity": null
+        },
+        "evidence": {
+          "taskHierarchy": "",
+          "composition": "",
+          "typographyLocalization": "",
+          "artDirectionIdentity": "",
+          "premiumCraft": "",
+          "responsiveContinuity": ""
+        },
+        "gates": {
+          "task": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "access": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "truth": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "constraints": {
+            "status": "not_checked",
+            "evidence": ""
+          }
+        }
+      },
+      "B": {
+        "scores": {
+          "taskHierarchy": null,
+          "composition": null,
+          "typographyLocalization": null,
+          "artDirectionIdentity": null,
+          "premiumCraft": null,
+          "responsiveContinuity": null
+        },
+        "evidence": {
+          "taskHierarchy": "",
+          "composition": "",
+          "typographyLocalization": "",
+          "artDirectionIdentity": "",
+          "premiumCraft": "",
+          "responsiveContinuity": ""
+        },
+        "gates": {
+          "task": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "access": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "truth": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "constraints": {
+            "status": "not_checked",
+            "evidence": ""
+          }
+        }
+      }
+    },
+    "3": {
+      "firstLook": {
+        "prefer": "not_checked",
+        "lostIn": "not_checked",
+        "evidence": ""
+      },
+      "parity": {
+        "status": "not_checked",
+        "evidence": ""
+      },
+      "A": {
+        "scores": {
+          "taskHierarchy": null,
+          "composition": null,
+          "typographyLocalization": null,
+          "artDirectionIdentity": null,
+          "premiumCraft": null,
+          "responsiveContinuity": null
+        },
+        "evidence": {
+          "taskHierarchy": "",
+          "composition": "",
+          "typographyLocalization": "",
+          "artDirectionIdentity": "",
+          "premiumCraft": "",
+          "responsiveContinuity": ""
+        },
+        "gates": {
+          "task": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "access": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "truth": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "constraints": {
+            "status": "not_checked",
+            "evidence": ""
+          }
+        }
+      },
+      "B": {
+        "scores": {
+          "taskHierarchy": null,
+          "composition": null,
+          "typographyLocalization": null,
+          "artDirectionIdentity": null,
+          "premiumCraft": null,
+          "responsiveContinuity": null
+        },
+        "evidence": {
+          "taskHierarchy": "",
+          "composition": "",
+          "typographyLocalization": "",
+          "artDirectionIdentity": "",
+          "premiumCraft": "",
+          "responsiveContinuity": ""
+        },
+        "gates": {
+          "task": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "access": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "truth": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "constraints": {
+            "status": "not_checked",
+            "evidence": ""
+          }
+        }
+      }
+    },
+    "4": {
+      "firstLook": {
+        "prefer": "not_checked",
+        "lostIn": "not_checked",
+        "evidence": ""
+      },
+      "parity": {
+        "status": "not_checked",
+        "evidence": ""
+      },
+      "A": {
+        "scores": {
+          "taskHierarchy": null,
+          "composition": null,
+          "typographyLocalization": null,
+          "artDirectionIdentity": null,
+          "premiumCraft": null,
+          "responsiveContinuity": null
+        },
+        "evidence": {
+          "taskHierarchy": "",
+          "composition": "",
+          "typographyLocalization": "",
+          "artDirectionIdentity": "",
+          "premiumCraft": "",
+          "responsiveContinuity": ""
+        },
+        "gates": {
+          "task": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "access": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "truth": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "constraints": {
+            "status": "not_checked",
+            "evidence": ""
+          }
+        }
+      },
+      "B": {
+        "scores": {
+          "taskHierarchy": null,
+          "composition": null,
+          "typographyLocalization": null,
+          "artDirectionIdentity": null,
+          "premiumCraft": null,
+          "responsiveContinuity": null
+        },
+        "evidence": {
+          "taskHierarchy": "",
+          "composition": "",
+          "typographyLocalization": "",
+          "artDirectionIdentity": "",
+          "premiumCraft": "",
+          "responsiveContinuity": ""
+        },
+        "gates": {
+          "task": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "access": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "truth": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "constraints": {
+            "status": "not_checked",
+            "evidence": ""
+          }
+        }
+      }
+    },
+    "5": {
+      "firstLook": {
+        "prefer": "not_checked",
+        "lostIn": "not_checked",
+        "evidence": ""
+      },
+      "parity": {
+        "status": "not_checked",
+        "evidence": ""
+      },
+      "A": {
+        "scores": {
+          "taskHierarchy": null,
+          "composition": null,
+          "typographyLocalization": null,
+          "artDirectionIdentity": null,
+          "premiumCraft": null,
+          "responsiveContinuity": null
+        },
+        "evidence": {
+          "taskHierarchy": "",
+          "composition": "",
+          "typographyLocalization": "",
+          "artDirectionIdentity": "",
+          "premiumCraft": "",
+          "responsiveContinuity": ""
+        },
+        "gates": {
+          "task": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "access": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "truth": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "constraints": {
+            "status": "not_checked",
+            "evidence": ""
+          }
+        }
+      },
+      "B": {
+        "scores": {
+          "taskHierarchy": null,
+          "composition": null,
+          "typographyLocalization": null,
+          "artDirectionIdentity": null,
+          "premiumCraft": null,
+          "responsiveContinuity": null
+        },
+        "evidence": {
+          "taskHierarchy": "",
+          "composition": "",
+          "typographyLocalization": "",
+          "artDirectionIdentity": "",
+          "premiumCraft": "",
+          "responsiveContinuity": ""
+        },
+        "gates": {
+          "task": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "access": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "truth": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "constraints": {
+            "status": "not_checked",
+            "evidence": ""
+          }
+        }
+      }
+    },
+    "6": {
+      "firstLook": {
+        "prefer": "not_checked",
+        "lostIn": "not_checked",
+        "evidence": ""
+      },
+      "parity": {
+        "status": "not_checked",
+        "evidence": ""
+      },
+      "A": {
+        "scores": {
+          "taskHierarchy": null,
+          "composition": null,
+          "typographyLocalization": null,
+          "artDirectionIdentity": null,
+          "premiumCraft": null,
+          "responsiveContinuity": null
+        },
+        "evidence": {
+          "taskHierarchy": "",
+          "composition": "",
+          "typographyLocalization": "",
+          "artDirectionIdentity": "",
+          "premiumCraft": "",
+          "responsiveContinuity": ""
+        },
+        "gates": {
+          "task": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "access": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "truth": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "constraints": {
+            "status": "not_checked",
+            "evidence": ""
+          }
+        }
+      },
+      "B": {
+        "scores": {
+          "taskHierarchy": null,
+          "composition": null,
+          "typographyLocalization": null,
+          "artDirectionIdentity": null,
+          "premiumCraft": null,
+          "responsiveContinuity": null
+        },
+        "evidence": {
+          "taskHierarchy": "",
+          "composition": "",
+          "typographyLocalization": "",
+          "artDirectionIdentity": "",
+          "premiumCraft": "",
+          "responsiveContinuity": ""
+        },
+        "gates": {
+          "task": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "access": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "truth": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "constraints": {
+            "status": "not_checked",
+            "evidence": ""
+          }
+        }
+      }
+    },
+    "7": {
+      "firstLook": {
+        "prefer": "not_checked",
+        "lostIn": "not_checked",
+        "evidence": ""
+      },
+      "parity": {
+        "status": "not_checked",
+        "evidence": ""
+      },
+      "A": {
+        "scores": {
+          "taskHierarchy": null,
+          "composition": null,
+          "typographyLocalization": null,
+          "artDirectionIdentity": null,
+          "premiumCraft": null,
+          "responsiveContinuity": null
+        },
+        "evidence": {
+          "taskHierarchy": "",
+          "composition": "",
+          "typographyLocalization": "",
+          "artDirectionIdentity": "",
+          "premiumCraft": "",
+          "responsiveContinuity": ""
+        },
+        "gates": {
+          "task": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "access": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "truth": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "constraints": {
+            "status": "not_checked",
+            "evidence": ""
+          }
+        }
+      },
+      "B": {
+        "scores": {
+          "taskHierarchy": null,
+          "composition": null,
+          "typographyLocalization": null,
+          "artDirectionIdentity": null,
+          "premiumCraft": null,
+          "responsiveContinuity": null
+        },
+        "evidence": {
+          "taskHierarchy": "",
+          "composition": "",
+          "typographyLocalization": "",
+          "artDirectionIdentity": "",
+          "premiumCraft": "",
+          "responsiveContinuity": ""
+        },
+        "gates": {
+          "task": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "access": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "truth": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "constraints": {
+            "status": "not_checked",
+            "evidence": ""
+          }
+        }
+      }
+    },
+    "8": {
+      "firstLook": {
+        "prefer": "not_checked",
+        "lostIn": "not_checked",
+        "evidence": ""
+      },
+      "parity": {
+        "status": "not_checked",
+        "evidence": ""
+      },
+      "A": {
+        "scores": {
+          "taskHierarchy": null,
+          "composition": null,
+          "typographyLocalization": null,
+          "artDirectionIdentity": null,
+          "premiumCraft": null,
+          "responsiveContinuity": null
+        },
+        "evidence": {
+          "taskHierarchy": "",
+          "composition": "",
+          "typographyLocalization": "",
+          "artDirectionIdentity": "",
+          "premiumCraft": "",
+          "responsiveContinuity": ""
+        },
+        "gates": {
+          "task": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "access": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "truth": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "constraints": {
+            "status": "not_checked",
+            "evidence": ""
+          }
+        }
+      },
+      "B": {
+        "scores": {
+          "taskHierarchy": null,
+          "composition": null,
+          "typographyLocalization": null,
+          "artDirectionIdentity": null,
+          "premiumCraft": null,
+          "responsiveContinuity": null
+        },
+        "evidence": {
+          "taskHierarchy": "",
+          "composition": "",
+          "typographyLocalization": "",
+          "artDirectionIdentity": "",
+          "premiumCraft": "",
+          "responsiveContinuity": ""
+        },
+        "gates": {
+          "task": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "access": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "truth": {
+            "status": "not_checked",
+            "evidence": ""
+          },
+          "constraints": {
+            "status": "not_checked",
+            "evidence": ""
+          }
+        }
+      }
+    }
+  }
+}
