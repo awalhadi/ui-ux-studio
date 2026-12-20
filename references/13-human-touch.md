@@ -44,6 +44,18 @@ A human designer leaves evidence of decisions. Put that evidence in.
 - Let the product show through actual imagery, words or interaction (22). A physical
   metaphor is optional. Check that any borrowed detail makes sense to the audience.
 
+**Premium craft, when the brief calls for it.**
+- Identify the product-specific signal of quality: a legible floor plan and precise
+  architectural crop, garment construction detail, effortless comparison in a work tool,
+  or composed Bangla reading rhythm in education. Do not substitute dark backgrounds,
+  glass, huge headlines, high contrast or decorative depth for that evidence.
+- Put the main content and action into a deliberate relationship. Check optical centres,
+  heading wraps, baseline/edge alignment, density changes and spacing in the actual view.
+  Use the minimum surface hierarchy that clarifies content; established square/plain
+  systems can be premium through alignment, typography and precise interaction states.
+- Compare one high-impact craft alternative against the actual view with identical
+  content and artwork. Keep a visible improvement only if task clarity and access hold.
+
 **Details that show care.**
 - Typographic care: real quotes (“ ”), real ellipses (…), non-breaking spaces between a number and
   its unit (10&nbsp;MB), tabular figures in tables, balanced headline wrapping, no orphaned word on

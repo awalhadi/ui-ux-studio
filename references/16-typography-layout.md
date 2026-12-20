@@ -37,6 +37,16 @@ Compare the visual mass of headlines, imagery, controls and empty space. Correct
 alignment, accidental tangents, ambiguous gaps and abrupt changes in section rhythm.
 Use 22 for art direction. Test short, long, sparse and overflowing states.
 
+For the first usable viewport, write a small information inventory: the task verb,
+current selection/context, evidence needed for the decision, comparison axes and
+available actions. Map it to a narrow and wide sketch before choosing a shell.
+Prioritise co-visible evidence over a decorative hero or an arbitrary number of cards.
+For inspect/filter tasks, preserve context when a selection changes; if narrow width
+requires a detail panel, keep the selected record and a reliable way back visible.
+For independent settings dimensions, favour an explicit labelled association, not
+ambiguous switches or a hidden channel. Do not compress critical text just to fit
+everything above the fold; make natural continuation and the next action apparent.
+
 Before simplifying, check what information the layout preserves. When a decision
 depends on two values, show their relationship explicitly, with units and the
 meaning of each value. When settings have multiple independent dimensions, preserve
