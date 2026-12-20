@@ -60,6 +60,14 @@ text-safe area at each crop. Recompose or use a separate mobile crop when they c
 Reserve image dimensions, supply appropriate alt text and preserve the task if media
 fails. Avoid presenting invented product imagery as evidence.
 
+When artwork is central to premium positioning, select or commission assets for the
+actual subject, viewing angles and useful detail, not an abstract decoration that can
+stand in for any product. Inspect available fidelity at display size; when assets are
+weak or unavailable, use a clearly labelled illustration or request better imagery
+rather than inventing evidence. In a controlled comparison, use the identical asset
+files and inventory; vary composition and appropriate crop only. Give each gallery
+view a distinct reason to exist and retain the browsing action beside dominant media.
+
 For custom artwork, identify the feature that makes this particular subject
 recognisable. Compose around that feature, then inspect at final size. If depth
 matters, check foreground overlap, scale cues, consistent light direction, contact

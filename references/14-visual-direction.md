@@ -10,6 +10,8 @@ If a project already has an identity, identify its recognisable features before 
 ## Explore the open decisions
 
 For open briefs, sketch at least two plausible interpretations of the same content.
+Use the three-study workflow in 23 for premium alternatives or rejected redesigns.
+Always preserve a previously preferred original for comparison where available.
 Start with a real unit of the product and decide what relationship the viewer needs to see.
 Change the composition, interaction model or narrative between candidates. A colour
 swap alone does not test a different idea. Use rough layouts or rendered studies if useful.

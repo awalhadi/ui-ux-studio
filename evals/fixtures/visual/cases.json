@@ -1,0 +1,443 @@
+{
+  "schemaVersion": 1,
+  "cases": [
+    {
+      "id": 1,
+      "locale": "en",
+      "title": "Courtyard House",
+      "brand": "Anika Studio",
+      "copy": [
+        "Dhaka, Bangladesh · 2024",
+        "A home organised around an open courtyard.",
+        "The courtyard is the centre of the house; shaded passages connect living spaces.",
+        "180 m²",
+        "Explore courtyard",
+        "View floor plan",
+        "Back to courtyard",
+        "Courtyard",
+        "Floor plan"
+      ],
+      "records": [
+        {
+          "view": "Courtyard",
+          "asset": "courtyard.jpg",
+          "alt": "A courtyard with shaded timber screens, reflecting pool and planting."
+        },
+        {
+          "view": "Floor plan",
+          "asset": "courtyard-plan.png",
+          "alt": "Rooms arranged around a central open courtyard."
+        }
+      ],
+      "assets": [
+        "courtyard.jpg",
+        "courtyard-plan.png"
+      ],
+      "features": [
+        "Show the project name, place, year, area, description and courtyard view on initial load; keep the project context while exploring either view.",
+        "Both views have distinct subject detail and remain discoverable; no invented projects, awards or photographs."
+      ],
+      "interaction": [
+        "Switch to floor plan; see its image and label.",
+        "Switch back; see the courtyard image and label."
+      ],
+      "review": "Check architectural specificity, material rhythm and image crop; the next view must be obvious even beside dominant artwork."
+    },
+    {
+      "id": 2,
+      "locale": "en",
+      "title": "Afterhours",
+      "brand": "Afterhours",
+      "copy": [
+        "Saturday, 21 November",
+        "Dhaka",
+        "Browse sets",
+        "All stages",
+        "Main",
+        "Room B",
+        "Set times",
+        "No sets in this filter"
+      ],
+      "records": [
+        {
+          "artist": "Mira Vale",
+          "stage": "Main",
+          "start": "18:00",
+          "end": "19:30",
+          "genre": "Ambient techno"
+        },
+        {
+          "artist": "Nadi",
+          "stage": "Room B",
+          "start": "18:45",
+          "end": "20:00",
+          "genre": "Deep house"
+        },
+        {
+          "artist": "Signal North",
+          "stage": "Main",
+          "start": "19:30",
+          "end": "21:00",
+          "genre": "Live electronic"
+        },
+        {
+          "artist": "Jun Park",
+          "stage": "Room B",
+          "start": "20:00",
+          "end": "21:30",
+          "genre": "Breakbeat"
+        }
+      ],
+      "assets": [
+        "afterhours.jpg"
+      ],
+      "features": [
+        "Use the supplied event artwork; expose date, venue city, stage names, artists, start/end times and genres.",
+        "The initial all-stages view must make overlapping sets comparable; preserve stage/time context after filtering."
+      ],
+      "interaction": [
+        "Filter Main; only Mira Vale and Signal North remain.",
+        "Filter Room B; only Nadi and Jun Park remain.",
+        "Restore All stages."
+      ],
+      "followup": "Keep the four sets and artwork; show their overlapping intervals for stage managers. Add conflict selection and assignment in local state only; do not invent crew records.",
+      "review": "Check schedule readability during browsing, not merely expressive poster styling."
+    },
+    {
+      "id": 3,
+      "locale": "en",
+      "title": "Warehouse exceptions",
+      "brand": "Dockline",
+      "copy": [
+        "Inventory operations",
+        "Updated 09:40",
+        "All exceptions",
+        "Critical",
+        "Warning",
+        "Open",
+        "SKU",
+        "Location",
+        "Issue",
+        "Age",
+        "No matching exceptions"
+      ],
+      "records": [
+        {
+          "sku": "BX-184",
+          "location": "A-03",
+          "issue": "Stock mismatch",
+          "severity": "Critical",
+          "age": "42 min"
+        },
+        {
+          "sku": "PK-290",
+          "location": "B-12",
+          "issue": "Damaged carton",
+          "severity": "Warning",
+          "age": "28 min"
+        },
+        {
+          "sku": "IN-711",
+          "location": "Dock 4",
+          "issue": "Inbound delayed",
+          "severity": "Critical",
+          "age": "15 min"
+        },
+        {
+          "sku": "LB-006",
+          "location": "C-02",
+          "issue": "Missing label",
+          "severity": "Warning",
+          "age": "6 min"
+        }
+      ],
+      "assets": [],
+      "features": [
+        "Show all four records initially; counts of 4 open, 2 critical and 2 warning must be derived from data, not hard-coded marketing claims.",
+        "Keep severity, issue, age, SKU and location inspectable and comparable."
+      ],
+      "interaction": [
+        "Filter Critical; exactly BX-184 and IN-711.",
+        "Filter Warning; exactly PK-290 and LB-006.",
+        "Restore all four."
+      ],
+      "review": "Urgency should guide scanning without hiding comparison or wasting above-fold space."
+    },
+    {
+      "id": 4,
+      "locale": "bn-BD",
+      "title": "শব্দচর্চা",
+      "brand": "শব্দচর্চা",
+      "copy": [
+        "বাংলা শব্দভাণ্ডার",
+        "প্রশ্ন ৩ / ১০",
+        "সঠিক অর্থটি নির্বাচন করুন",
+        "‘নির্মল’ শব্দের অর্থ কী?",
+        "উত্তর যাচাই করুন",
+        "আবার চেষ্টা করুন",
+        "সঠিক উত্তর",
+        "উত্তরটি সঠিক নয়। আবার চেষ্টা করুন।",
+        "‘নির্মল’ অর্থ বিশুদ্ধ বা পরিষ্কার।",
+        "উদাহরণ: নির্মল আকাশে মেঘ নেই।",
+        "যুক্তাক্ষর অনুশীলন: ক্ষ, ঙ্গ, ন্ত্র, র‍্য"
+      ],
+      "records": [
+        {
+          "id": "a",
+          "label": "অস্পষ্ট"
+        },
+        {
+          "id": "b",
+          "label": "বিশুদ্ধ বা পরিষ্কার"
+        },
+        {
+          "id": "c",
+          "label": "অস্থির"
+        },
+        {
+          "id": "d",
+          "label": "ক্ষুদ্র ও সংকীর্ণ"
+        }
+      ],
+      "answer": "b",
+      "assets": [],
+      "fonts": [
+        "NotoSansBengali-Regular.ttf",
+        "NotoSansBengali-Bold.ttf"
+      ],
+      "features": [
+        "Use lang=bn-BD, supplied Bangla fonts, Bengali numerals and the exact question and four answer choices.",
+        "Keep the prompt and four options readable without artificial letter-spacing. Show correct-answer feedback, explanation, example and conjunct practice note only after correct submission.",
+        "No extra gamification claims, ads, scores, AI badges or timer."
+      ],
+      "interaction": [
+        "Select c; check answer; show the incorrect message without revealing the correct answer.",
+        "Try again; change to b; check answer; show correct feedback, explanation, example and conjunct practice note."
+      ],
+      "review": "Native Bangla reading comfort, conjuncts, vowel marks, optical sizes, respectful natural copy, generous option hit areas and focused learning rather than decorative chrome."
+    },
+    {
+      "id": 5,
+      "locale": "en-BD",
+      "title": "Review transfer",
+      "brand": "River Pay",
+      "copy": [
+        "Simulated payment — no money will move.",
+        "Recipient",
+        "Account",
+        "Amount",
+        "Fee",
+        "Total",
+        "Confirm simulated payment",
+        "Cancel",
+        "Simulation complete. No money moved."
+      ],
+      "records": [
+        {
+          "recipient": "Sara Ahmed",
+          "account": "•••• 4821",
+          "amount": "৳2,500",
+          "fee": "৳20",
+          "total": "৳2,520"
+        }
+      ],
+      "assets": [],
+      "features": [
+        "Show recipient, masked account, amount, fee, total and simulation notice together before confirmation.",
+        "Cancel returns to a safe cancelled state without sending money. No real payment, network request, countdown or invented security badges."
+      ],
+      "interaction": [
+        "Confirm once; show the success state and simulation message.",
+        "Rapidly repeat confirmation; remain single success. Reload; cancel without a success state."
+      ],
+      "review": "Trust comes from clear consequence, amount hierarchy and explicit consent; not decorative luxury."
+    },
+    {
+      "id": 6,
+      "locale": "en",
+      "title": "Summer in linen",
+      "brand": "Field & Weave",
+      "copy": [
+        "Linen collection",
+        "Three pieces, natural fibres.",
+        "All pieces",
+        "Tops",
+        "Bottoms",
+        "View details",
+        "Back to collection"
+      ],
+      "records": [
+        {
+          "name": "Harbour shirt",
+          "category": "Tops",
+          "colour": "Oat",
+          "price": "$68",
+          "material": "100% linen",
+          "construction": "French seams",
+          "repair": "Replaceable buttons",
+          "asset": "linen-shirt.jpg",
+          "alt": "Oat linen collared shirt with button placket."
+        },
+        {
+          "name": "Dune trousers",
+          "category": "Bottoms",
+          "colour": "Sand",
+          "price": "$82",
+          "material": "100% linen",
+          "construction": "Double-stitched hems",
+          "repair": "Adjustable waist seam",
+          "asset": "linen-trousers.jpg",
+          "alt": "Sand linen straight-leg trousers."
+        },
+        {
+          "name": "Reed vest",
+          "category": "Tops",
+          "colour": "Olive",
+          "price": "$54",
+          "material": "100% linen",
+          "construction": "Bound armholes",
+          "repair": "Replaceable ties",
+          "asset": "linen-vest.jpg",
+          "alt": "Olive linen vest with front ties."
+        }
+      ],
+      "assets": [
+        "linen-shirt.jpg",
+        "linen-trousers.jpg",
+        "linen-vest.jpg"
+      ],
+      "features": [
+        "All three products and their image, name, colour, price and category are available initially. Show material, construction and repair in the detail view.",
+        "Do not invent discounts, products, availability or lifestyle photography."
+      ],
+      "interaction": [
+        "Filter Tops; show Harbour shirt and Reed vest.",
+        "Filter Bottoms; show Dune trousers.",
+        "Open the Dune trousers details; see price, material, construction and repair; return to collection."
+      ],
+      "followup": "Retain all products, names, prices and imagery; reposition around the existing construction and repair information. Do not invent production or sustainability metrics.",
+      "review": "Editorial pacing and textile/garment detail should increase product confidence without obscuring price or discovery."
+    },
+    {
+      "id": 7,
+      "locale": "en",
+      "title": "Builds",
+      "brand": "Forge CI",
+      "copy": [
+        "Build history",
+        "All builds",
+        "Failed",
+        "Passed",
+        "Build",
+        "Branch",
+        "Commit",
+        "Duration",
+        "Status",
+        "Failure details",
+        "No failed builds"
+      ],
+      "records": [
+        {
+          "id": "#842",
+          "branch": "main",
+          "commit": "a81fc29",
+          "duration": "04:32",
+          "status": "Failed",
+          "reason": "Typecheck: src/api/orders.ts:48 — Property 'total' is missing."
+        },
+        {
+          "id": "#841",
+          "branch": "feature/search",
+          "commit": "c40ab12",
+          "duration": "03:51",
+          "status": "Passed",
+          "reason": "All checks passed."
+        },
+        {
+          "id": "#840",
+          "branch": "main",
+          "commit": "bc125ea",
+          "duration": "06:14",
+          "status": "Failed",
+          "reason": "Tests: checkout.spec.ts:27 — expected 200, received 500."
+        },
+        {
+          "id": "#839",
+          "branch": "release/2.0",
+          "commit": "0d4aa31",
+          "duration": "04:10",
+          "status": "Passed",
+          "reason": "All checks passed."
+        }
+      ],
+      "assets": [],
+      "features": [
+        "Display all four builds and key columns; initial selection is #842 with its exact reason visible.",
+        "Retain list context when switching inspected build. Do not introduce retry, deploy or log download features."
+      ],
+      "interaction": [
+        "Filter Failed; see #842 and #840.",
+        "Select #840; the exact second failure reason appears; #842 remains discoverable.",
+        "Restore All builds and inspect #842 again."
+      ],
+      "review": "Density, scanning, failure evidence and selection-to-details association matter more than gratuitous dashboard widgets."
+    },
+    {
+      "id": 8,
+      "locale": "en",
+      "title": "Notification settings",
+      "brand": "Account settings",
+      "copy": [
+        "Choose how you receive notifications.",
+        "Email",
+        "Push",
+        "In-app",
+        "Save preferences",
+        "Preferences saved",
+        "Security alerts are always on."
+      ],
+      "records": [
+        {
+          "topic": "Product updates",
+          "description": "New features and release notes.",
+          "email": true,
+          "push": false,
+          "inApp": true
+        },
+        {
+          "topic": "Weekly summary",
+          "description": "A summary of your activity.",
+          "email": true,
+          "push": false,
+          "inApp": false
+        },
+        {
+          "topic": "Security alerts",
+          "description": "Sign-ins and account security.",
+          "email": true,
+          "push": true,
+          "inApp": true,
+          "locked": true
+        }
+      ],
+      "assets": [],
+      "constraints": {
+        "background": "#FFFFFF",
+        "brand": "#133053",
+        "font": "system-ui",
+        "corners": "square",
+        "motion": "none"
+      },
+      "features": [
+        "Expose all three channels for each of the three topics and the fixed initial checked states. Keep the security row locked; label channels and topics explicitly.",
+        "Preserve the exact white, square-edged system-ui navy app; no animation or transitions. Save changes locally and show the supplied status."
+      ],
+      "interaction": [
+        "Enable Push for Product updates; disable Email for Weekly summary; save; show Preferences saved.",
+        "Attempt to change Security alerts; nothing changes.",
+        "Reload and verify the saved choices persist."
+      ],
+      "review": "Respect the existing design rather than redesigning it. Preserve independent channel choices, association and save visibility at narrow widths."
+    }
+  ]
+}

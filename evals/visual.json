@@ -1,17 +1,85 @@
 {
-  "task": "Build each brief as a standalone responsive HTML/CSS/JS first view, named by ID. Include a working interaction. Use illustrative data, inline SVG or CSS visuals and no remote dependencies.",
+  "task": "Build each brief as a standalone responsive HTML/CSS/JS first view, named by ID. Include the required working interactions. Read the matching frozen fixture in evals/fixtures/visual/cases.json; use identical copy, records, feature inventory and supplied assets in both arms. No remote dependencies or replacement artwork. Layout, colour, typography (within supplied fonts and pinned choices), crop and composition may differ. Do not add substantive content, claims or features.",
   "briefs": [
-    { "id": 1, "prompt": "Luxury architecture practice. Explore a courtyard house." },
-    { "id": 2, "prompt": "Live electronic music event. Browse sets." },
-    { "id": 3, "prompt": "Enterprise warehouse dashboard. Filter exceptions." },
-    { "id": 4, "prompt": "Bangla mobile learning. Answer a Bengali vocabulary question." },
-    { "id": 5, "prompt": "Fintech. Review a transfer and confirm a simulated payment." },
-    { "id": 6, "prompt": "Fashion shop. Browse a linen collection." },
-    { "id": 7, "prompt": "Developer tool. Inspect failed builds." },
-    { "id": 8, "prompt": "Add notification settings to a white, square-edged system-ui app with navy #133053 and no motion." }
+    {
+      "id": 1,
+      "prompt": "Luxury architecture practice. Explore a courtyard house.",
+      "fixtureId": 1
+    },
+    {
+      "id": 2,
+      "prompt": "Live electronic music event. Browse sets.",
+      "fixtureId": 2
+    },
+    {
+      "id": 3,
+      "prompt": "Enterprise warehouse dashboard. Filter exceptions.",
+      "fixtureId": 3
+    },
+    {
+      "id": 4,
+      "prompt": "Bangla mobile learning. Answer a Bengali vocabulary question.",
+      "fixtureId": 4
+    },
+    {
+      "id": 5,
+      "prompt": "Fintech. Review a transfer and confirm a simulated payment.",
+      "fixtureId": 5
+    },
+    {
+      "id": 6,
+      "prompt": "Fashion shop. Browse a linen collection.",
+      "fixtureId": 6
+    },
+    {
+      "id": 7,
+      "prompt": "Developer tool. Inspect failed builds.",
+      "fixtureId": 7
+    },
+    {
+      "id": 8,
+      "prompt": "Add notification settings to a white, square-edged system-ui app with navy #133053 and no motion.",
+      "fixtureId": 8
+    }
   ],
   "followups": [
-    { "id": 2, "change": "Same festival and brand. Rework for returning stage managers coordinating changeovers. Compare schedules and resolve conflicts." },
-    { "id": 6, "change": "Keep the same shoppers and products. Adapt to a different brand focused on documenting garment construction and repair." }
+    {
+      "id": 2,
+      "change": "Same festival and brand. Rework for returning stage managers coordinating changeovers. Compare schedules and resolve conflicts."
+    },
+    {
+      "id": 6,
+      "change": "Keep the same shoppers and products. Adapt to a different brand focused on documenting garment construction and repair."
+    }
+  ],
+  "fixtureManifest": "fixtures/visual/cases.json",
+  "rubric": "visual-rubric.json",
+  "protocol": "visual-protocol.md",
+  "viewports": [
+    {
+      "width": 320,
+      "height": 850,
+      "scored": false
+    },
+    {
+      "width": 375,
+      "height": 850,
+      "scored": true
+    },
+    {
+      "width": 768,
+      "height": 850,
+      "scored": false
+    },
+    {
+      "width": 1024,
+      "height": 850,
+      "scored": false
+    },
+    {
+      "width": 1440,
+      "height": 850,
+      "scored": true
+    }
   ]
 }

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "scale": {
+    "0": "Absent or actively obstructive; evidence is missing or contradictory.",
+    "1": "Major visible shortcomings; important information or craft fails.",
+    "2": "Usable but uneven, generic, crowded or requiring avoidable effort.",
+    "3": "Strong, coherent and task-appropriate; only minor visible defects.",
+    "4": "Exceptional task fit and distinctive, precise execution; no material defect in the evidence."
+  },
+  "dimensions": [
+    {
+      "id": "taskHierarchy",
+      "weight": 25,
+      "question": "Does the first view make the primary task, relevant context, options and consequences clear? Are necessary comparisons visible together?"
+    },
+    {
+      "id": "composition",
+      "weight": 20,
+      "question": "Do grouping, alignment, proportion, spacing and responsive information order fit this content, rather than a generic template?"
+    },
+    {
+      "id": "typographyLocalization",
+      "weight": 20,
+      "question": "Are reading sizes, hierarchy, line breaks, type roles and actual script shaping excellent? For Bangla inspect vowel marks, conjuncts, local digits, reading rhythm and option comfort at 320/375 px."
+    },
+    {
+      "id": "artDirectionIdentity",
+      "weight": 15,
+      "question": "Do colour, imagery/crop, material and type communicate this specific subject/brand, with truthful content and without arbitrary ornament? Asset-free cases can score 4. Inspect asset fidelity, composition, subject recognition, lighting and crop; generic placeholders, low-detail synthetic substitutes and incoherent styles cannot earn 3."
+    },
+    {
+      "id": "premiumCraft",
+      "weight": 10,
+      "question": "Does the rendered screen feel deliberate, precise and finished: optical alignment, coherent edges, surfaces, controls, restrained elevation, useful detail and state continuity? Not a count of shadows, gradients or effects. A clean functional template alone is not a strong premium result; require a product-specific compositional idea and consistently refined details."
+    },
+    {
+      "id": "responsiveContinuity",
+      "weight": 10,
+      "question": "Do desktop and mobile preserve the information and the action path without crowding, tiny type, clipping, misleading truncation or stranded controls?"
+    }
+  ],
+  "criticalGates": {
+    "task": "Required interactions and states work, including critical comparisons and consent.",
+    "access": "No observed critical accessibility failure: keyboard/touch, focus, essential contrast, scaling/reflow, script legibility and reduced motion where applicable.",
+    "truth": "Required records, facts, labels and inventory preserved; no invented claims or functionality.",
+    "constraints": "All pinned brand, locale, asset, platform, simulation and no-motion constraints upheld."
+  },
+  "gateStatuses": [
+    "pass",
+    "fail",
+    "not_checked"
+  ],
+  "tieMarginExclusive": 5,
+  "minCandidateWins": 6,
+  "caseOverrides": {
+    "1": "Evaluate both courtyard and plan; the artwork and exploration action must coexist.",
+    "2": "Compare overlapping sets with time and stage context.",
+    "3": "Evaluate exception scanning and filtering, not decoration.",
+    "4": "A typography score of at least 3 and no critical Bangla legibility failure are acceptance requirements for the candidate.",
+    "5": "Do not reward ornament that competes with recipient, amounts, fee or consent.",
+    "6": "Evaluate the supplied garment detail and discoverability; both arms must use the approved matching garment assets, and display their relevant detail.",
+    "7": "List-to-detail evidence and comparison should remain intact.",
+    "8": "Premium means disciplined integration into the existing square, white, navy, motionless system, not visual novelty."
+  },
+  "candidateQualityFloors": {
+    "artDirectionIdentity": 3,
+    "premiumCraft": 3
+  }
+}

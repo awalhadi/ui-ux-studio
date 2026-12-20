@@ -90,6 +90,31 @@ PERFORMANCE
 [ ] Localised rendering checked (scripts, numerals, one numeral system, RTL mirroring)
 ```
 
+## Evidence before a visual-quality claim
+
+For new looks and substantial redesigns, review settled narrow and wide screenshots
+side by side at actual size, and inspect the task's changed state. For a visual-only
+comparison keep copy, records, feature inventory, viewport and source artwork fixed;
+record intentional content or asset changes separately when they are in scope.
+Record the exact view/state, observable defect, targeted change and recapture. Verify
+one or two highest-impact problems before claiming an improvement; stop once the
+scope is met rather than endlessly decorating. Check the first-view action, critical
+co-visible comparisons and media detail, then optical composition and typography.
+Before measuring layout, compare which screen you would keep for its appearance
+and identify any lost visual strength. Record owner preference separately. Retain
+the owner-preferred version when a redesign loses that comparison.
+A premium claim requires specific visible craftsmanship, not checklist totals.
+Apply the workflow in 23: judge art direction and product identity independently
+from functional cleanliness. Record at least one rendered critique/refinement for
+a substantial redesign. Human preference and independent skill A/B are distinct
+from a manual implementation comparison.
+For Bangla, capture the longest question/option and conjuncts in the actual loaded
+font; review 320/375 px where supported and text scaling. Note whether a fluent reader
+and real device checked them. Treat a task, truth, accessibility or pinned-design
+failure as a blocker regardless of artistic score. Distinguish evidence unavailable
+from pass. For controlled skill development see the separate visual benchmark protocol
+in the source repository at `evals/visual-protocol.md`.
+
 ## Usability testing protocol
 
 Example protocol for research when available. Choose sample and targets for the project.

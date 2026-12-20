@@ -3,7 +3,7 @@ name: ui-ux-studio
 description: Design, implement and critique user interfaces across web, mobile and desktop. Use for visual direction, redesigns, landing pages, dashboards, flows, components, font pairing, colour palettes, tokens, animation, accessibility reviews, localisation and UX copy including error and empty states. Skip unrelated backend work, general writing and programming questions without a UI task.
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
   tags: "ui, ux, design, design-system, design-tokens, animation, motion, micro-interactions, frontend, web-design, mobile-design, accessibility, wcag, tailwind, react, nextjs, flutter, swiftui, jetpack-compose, react-native"
 ---
 
@@ -36,7 +36,8 @@ Combine routes as needed. Use `assets/` templates for requested specs or records
 
 | Task | Guidance |
 |---|---|
-| New look or substantial redesign | 01 discovery, 14 visual direction, 15 genericity, 13 visual craft, 16 type and composition, 22 colour and art direction |
+| New look or substantial redesign | 01 discovery, 14 visual direction, 15 genericity, 13 visual craft, 16 type and composition, 22 colour and art direction, 23 production visual workflow |
+| Premium design, rejected artwork or visual output | 23 workflow, 13 craft, 16 type, 22 art direction, 09 localisation, 19 gate |
 | Palette, backgrounds, imagery or design system | 22, 04 tokens, 08 accessibility, 05 components as needed |
 | Fonts or layout | 16, 09 for script and locale, 06 for flows |
 | Screen or component | 02 principles, 05, 06, 12 writing, 07 for high stakes. Add new look guidance when setting an identity |
@@ -48,11 +49,24 @@ Combine routes as needed. Use `assets/` templates for requested specs or records
 
 ## Choose a direction when the brief leaves it open
 
+For substantial new looks, premium briefs and rejected designs, follow the operational
+workflow in 23: research transferable design principles, establish visual intent,
+identify what the owner values in the original and inspect the source artwork.
+When the owner rejects a redesign or requests premium alternatives, keep that
+original as a contender. Render three distinct first-view studies when feasible
+(14, 23). Preserve the strongest visual cue through each study. Use the brief
+to decide which study to advance, and keep the original if none improves it.
 Compare materially different concepts using the same real content (14). Sketch the
 first usable view at the relevant screen sizes. Include the actual control labels and
 sample records. Identify the detail someone would miss if it were hidden. Select the
 strongest fit independently unless the user wants to choose. State the key tradeoff
 briefly. When a direction is set, apply it directly. A small fix needs no concept pitch.
+Before styling, identify the screen's dominant task, the facts or choices that must be
+read together, and the subject/brand detail that would make a generic layout inappropriate.
+Use these as the priorities for the first-view composition at both phone and desktop sizes.
+When premium is requested, show care through confident type, proportion, optical alignment,
+specific media and coherent states; do not add luxury effects or novelty to an established
+system just to make it look expensive (13, 16, 22).
 Use the project's token and component conventions. A sample palette or recipe is never
 evidence for a choice. Keep the direction record optional and preserve existing decisions.
 Do not write project records for advice or plan-only tasks.
@@ -63,6 +77,20 @@ When building UI, run it where possible. For a web code audit run UI lint first.
 Look for implementation shortcuts. Does the interaction help with the user's verb?
 Can they compare related facts without opening and closing panels? Does the artwork
 show something specific about the subject at each size? Check visual craft in 13.
+For Bangla and other non-Latin scripts, check the actual loaded font and real specimens
+at narrow widths before judging the look (09, 16). Check letterforms, marks, wrapping,
+numerals, actual text size and touch comfort; a font declaration is not verification.
+When evaluating visual-layout changes, hold records, feature inventory and source
+artwork constant unless changing them is in scope; do not improve apparent simplicity
+by dropping a useful choice or detail.
+For substantial redesigns, capture a settled real baseline and candidate at matched
+viewports/state where possible. Inspect and refine at least one meaningful visible
+weakness; if a render or check is unavailable, label that gap. Reject placeholder
+artwork and generic but merely functional templates as finished premium designs.
+Review side by side before reading metrics. Document what became more appealing,
+what was lost, and what stayed recognisable. An earlier button, fewer pixels,
+a passing linter or a higher aggregate score cannot establish visual preference.
+If the owner prefers the original, retain it and separate any useful fixes.
 Compare the weakest part before and after a targeted change. Keep improvements, retest
 affected states and stop when the task works and no material defect remains in scope.
 Do not remove a useful element to satisfy a checklist.

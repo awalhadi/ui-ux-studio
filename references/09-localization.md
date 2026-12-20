@@ -16,6 +16,28 @@ Bangla is the worked case here; the same thinking applies to Devanagari, Tamil, 
 - Use larger line heights (1.6–1.7) for body and question text; marks above and below need room.
 - Do not truncate words mid-glyph; allow wrapping. Buttons grow in height rather than cutting text.
 
+## Bangla-first design pass
+
+- Treat Bangla as the primary reading language: compose directly with the real labels,
+  longest question and answers, not translated Latin placeholders. Establish optical hierarchy
+  before choosing decorative display type. A calm readable surface can be premium.
+- On web, set the document language (for example `lang="bn-BD"`); give mixed-language
+  runs their actual language when it matters. Load a licensed font with verified Bangla
+  shaping and all required weights, such as Noto Sans Bengali. Use normal letter-spacing;
+  do not force per-character spans into shaped words. Avoid synthetic bold and fixed-height
+  clipped text containers.
+- At common compact widths such as 320 and 375 CSS px, inspect screenshots at actual size:
+  ক্ষ, ঙ্গ, ন্ত্র, র‍্য, প্রত্যাশা, শিক্ষার্থী, প্রশিক্ষণ, vowel marks, ০–৯ and ৳; check
+  the longest real label, multiple lines, selected/wrong/correct states and 200% scaling.
+  Starting points for dense learning: about 18–20 px question text, 16–18 px answer text,
+  line-height 1.6–1.7; adjust by actual font and device, not a rigid scale.
+- Keep answer controls easy to scan and touch; let rows grow rather than ellipsising or
+  centring long multiline copy where that impairs reading. Do not put an answer or
+  progress interpretation in colour alone. Check that navigation/feedback retains the
+  current question rather than forcing a screen jump.
+- Request fluent-reader review and test on supported low-end Android where possible.
+  Mark unverified shaping, native performance and language quality separately.
+
 ## Numbers
 
 - Use the local numerals in local-language UI (Bengali ০–৯), and **one numeral system per screen**.

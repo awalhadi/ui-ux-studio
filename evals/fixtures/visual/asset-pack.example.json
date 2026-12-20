@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "reviewer": "REPLACE_WITH_REVIEWER",
+  "reviewDate": "REPLACE_WITH_DATE",
+  "assets": [
+    {
+      "file": "afterhours.jpg",
+      "role": "original event key visual that fits the event",
+      "origin": "original",
+      "creator": "REPLACE_WITH_CREATOR",
+      "source": "REPLACE_WITH_SOURCE",
+      "license": "REPLACE_WITH_LICENSE",
+      "alt": "REPLACE_WITH_ALT",
+      "qualityEvidence": "REPLACE_WITH_VISUAL_REVIEW",
+      "review": "pending"
+    },
+    {
+      "file": "courtyard-plan.png",
+      "role": "legible architectural plan matching the courtyard concept",
+      "origin": "original",
+      "creator": "REPLACE_WITH_CREATOR",
+      "source": "REPLACE_WITH_SOURCE",
+      "license": "REPLACE_WITH_LICENSE",
+      "alt": "REPLACE_WITH_ALT",
+      "qualityEvidence": "REPLACE_WITH_VISUAL_REVIEW",
+      "review": "pending"
+    },
+    {
+      "file": "courtyard.jpg",
+      "role": "architectural photograph or accurate concept render",
+      "origin": "original",
+      "creator": "REPLACE_WITH_CREATOR",
+      "source": "REPLACE_WITH_SOURCE",
+      "license": "REPLACE_WITH_LICENSE",
+      "alt": "REPLACE_WITH_ALT",
+      "qualityEvidence": "REPLACE_WITH_VISUAL_REVIEW",
+      "review": "pending"
+    },
+    {
+      "file": "linen-shirt.jpg",
+      "role": "linen shirt detail, matching fixture",
+      "origin": "original",
+      "creator": "REPLACE_WITH_CREATOR",
+      "source": "REPLACE_WITH_SOURCE",
+      "license": "REPLACE_WITH_LICENSE",
+      "alt": "REPLACE_WITH_ALT",
+      "qualityEvidence": "REPLACE_WITH_VISUAL_REVIEW",
+      "review": "pending"
+    },
+    {
+      "file": "linen-trousers.jpg",
+      "role": "linen trousers detail, matching fixture",
+      "origin": "original",
+      "creator": "REPLACE_WITH_CREATOR",
+      "source": "REPLACE_WITH_SOURCE",
+      "license": "REPLACE_WITH_LICENSE",
+      "alt": "REPLACE_WITH_ALT",
+      "qualityEvidence": "REPLACE_WITH_VISUAL_REVIEW",
+      "review": "pending"
+    },
+    {
+      "file": "linen-vest.jpg",
+      "role": "linen vest detail, matching fixture",
+      "origin": "original",
+      "creator": "REPLACE_WITH_CREATOR",
+      "source": "REPLACE_WITH_SOURCE",
+      "license": "REPLACE_WITH_LICENSE",
+      "alt": "REPLACE_WITH_ALT",
+      "qualityEvidence": "REPLACE_WITH_VISUAL_REVIEW",
+      "review": "pending"
+    }
+  ]
+}
