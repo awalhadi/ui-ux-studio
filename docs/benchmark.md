@@ -66,8 +66,21 @@ for 14 queries an agent would form for this skill's use cases. Top result shown.
 
 ## Visual quality
 
-Run the eight briefs in `evals/visual.json` against the original and revised skills in
-separate clean sessions. Keep the model, prompts, asset constraints, tool access, time
+The procedure below describes the 2.0 development comparisons. For future runs, the
+proposed controlled protocol is in [Visual protocol](../evals/visual-protocol.md):
+shared fixtures and artwork, an input hash lock, explicit evidence-based weighted
+rubric, blind review, approved artwork provenance and premium-quality floors. Keep earlier observations separate; no new
+candidate scores or release improvement have been established by adding the
+protocol. Use the current preparation and capture filenames for new runs.
+A separate real-product visual pilot is described in [Product pilot protocol](../evals/product-pilot-protocol.md).
+Manual layout refinements on existing products are diagnostic examples.
+Record first-look preference independently of weighted scores. A material visual
+regression blocks acceptance, even when the action is higher on the screen.
+
+### Historical 2.0 procedure
+
+The eight briefs in the then-current `evals/visual.json` were intended to be run
+against the original and revised skills in separate clean sessions. Keep the model, prompts, asset constraints, tool access, time
 budget and viewport conditions comparable. Record revisions and any differences.
 Give each builder the task and briefs only. Use the followups separately to check how
 one change in audience or positioning affects composition while preserving pinned choices.
@@ -92,7 +105,7 @@ The nine prompts in `evals/evals.json` cover functional behaviour. Evaluate agai
 the expected outcomes with compatible project fixtures. Record partial checks when
 native tooling or a real project is missing. Neither suite measures trigger recall.
 
-### Development runs for 2.0
+### Development runs for 2.0 (historical; not content-controlled)
 
 The baseline used revision `988ddfd`. Separate agents built eight offline HTML
 prototypes per version with CSS or SVG assets and illustrative content. A model
